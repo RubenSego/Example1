@@ -1040,5 +1040,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.Build.Profile.BuildProfileQualitySettings
   m_DefaultQualityLevel: Meta Quest (Build Profile)
   m_QualityLevels:
-  - Mobile
   - Meta Quest (Build Profile)
+  - Mobile
